@@ -1,0 +1,109 @@
+body{
+  background-color:rgb(159, 132, 132);
+}
+.app-root {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 2rem;
+	background: linear-gradient(180deg, rgba(100, 110, 255, 0.06), transparent 40%);
+}
+
+.card {
+	width: 360px;
+	max-width: 95vw;
+	padding: 2rem;
+	border-radius: 12px;
+	background: var(--card-bg, rgba(12, 12, 12, 0.5));
+	box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+	color: inherit;
+	text-align: center;
+}
+
+.card h1 {
+	margin: 0 0 0.5rem 0;
+	font-size: 1.6rem;
+}
+
+.count {
+	font-size: 3.5rem;
+	font-weight: 700;
+	margin: 0.5rem 0 1.25rem 0;
+	letter-spacing: -0.02em;
+}
+
+.controls {
+	display: flex;
+	gap: 0.75rem;
+	justify-content: center;
+}
+
+.btn {
+	min-width: 64px;
+	padding: 0.6rem 1rem;
+	border-radius: 8px;
+	border: none;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+	box-shadow: 0 6px 12px rgba(2,6,23,0.4);
+}
+.btn:active { transform: translateY(1px) }
+.btn:focus { outline: 3px solid rgba(100,110,255,0.18); }
+.btn.reset {
+	background: rgba(255,255,255,0.06);
+	color: inherit;
+}
+.btn.positive {
+	background: linear-gradient(180deg,#6fe3a8,#14b68f);
+	color: #042615;
+}
+.btn.positive:hover { filter: brightness(0.98) }
+
+.btn.negative {
+	background: linear-gradient(180deg,#ffb4b4,#ff6b6b);
+	color: #2b0000;
+}
+.btn.negative:hover { filter: brightness(0.98) }
+
+.btn.neutral {
+	background: linear-gradient(180deg,#e6e6e6,#d6d6d6);
+	color: #0b0b0b;
+}
+
+@media (prefers-color-scheme: light) {
+	.card { background: #fff; box-shadow: 0 8px 20px rgba(20,30,50,0.08); }
+	.btn.reset { background: #f3f4f6 }
+}
+.lead {
+	margin: 0 0 0.5rem 0;
+	font-size: 0.95rem;
+	color: rgba(255,255,255,0.85);
+}
+.helper {
+	margin-top: 1rem;
+	font-size: 0.9rem;
+	color: rgba(255,255,255,0.7);
+}
+
+.badges { display: flex; gap: 0.5rem; justify-content: center; margin-bottom: 0.75rem }
+.badge {
+	padding: 0.25rem 0.6rem;
+	border-radius: 999px;
+	font-weight: 600;
+	font-size: 0.85rem;
+	background: rgba(255,255,255,0.06);
+}
+.badge.info { background: rgba(255,255,255,0.04); }
+.badge.positive { background: linear-gradient(90deg,#7ff3b8,#1fbf98); color: #022913 }
+.badge.negative { background: linear-gradient(90deg,#ffb4b4,#ff7171); color: #2b0000 }
+.badge.neutral { background: rgba(255,255,255,0.06); color: inherit }
+.btn.big { font-size: 1.2rem; padding: 0.8rem 1.1rem }
+
+@media (prefers-color-scheme: light) {
+	.lead, .helper { color: #334155 }
+	.badge { color: #071028 }
+}
+
